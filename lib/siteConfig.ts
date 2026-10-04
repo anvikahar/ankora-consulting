@@ -3,7 +3,7 @@ export const siteConfig = {
   shortName: "WakeUpGLOBAL",
   tagline: "Technology • Creativity • Growth",
   subtitle: "Digital Technology & Creative Solutions",
-  phone: "+960 123 4567",
+  phone: "+960 986 3447",
   email: "hellowakeup7@gmail.com",
   location: "Maldives",
   social: { linkedin: "#", instagram: "#", facebook: "#", youtube: "#" },
